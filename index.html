@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mohamed ali — Front-End Developer</title>
+  <meta name="description" content="Portfolio — Mohamed ali | Front-End Developer (React, HTML, CSS, JavaScript)" />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --accent:#06b6d4;
+      --glass: rgba(255,255,255,0.03);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; background: linear-gradient(180deg,#071028 0%, #071a2f 60%); color:#e6eef6;
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      line-height:1.45; padding:36px;
+    }
+    .container{max-width:1100px;margin:0 auto}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{
+      width:120px;height:120px;border-radius:16px;overflow:hidden;flex-shrink:0;
+      box-shadow:0 8px 30px rgba(2,6,23,0.6); background:linear-gradient(135deg,#082435,#032a36);
+      display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,0.04)
+    }
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{margin:0;font-size:28px}
+    .sub{color:var(--muted);margin-top:6px;font-size:14px}
+    .contact{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+    .btn{
+      display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;
+      background:linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.04); color:inherit;text-decoration:none;font-size:13px;
+    }
+    .btn.primary{background:linear-gradient(90deg,#06b6d4,#3b82f6); color:#042027; font-weight:600}
+    main{display:grid;grid-template-columns:1fr 340px;gap:28px;margin-top:30px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:18px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+    .projects{display:grid;gap:14px}
+    .proj{display:flex;gap:14px;align-items:stretch}
+    .thumb{width:150px;height:100px;border-radius:10px;background:linear-gradient(135deg,#072a2f,#04293a);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;border:1px solid rgba(255,255,255,0.02)}
+    .proj-info h3{margin:0;font-size:16px}
+    .proj-info p{margin:8px 0 0;color:var(--muted);font-size:13px}
+    .tags{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+    .tag{font-size:12px;padding:6px 8px;border-radius:10px;background:rgba(255,255,255,0.02);color:var(--muted);border:1px solid rgba(255,255,255,0.02)}
+    aside .section-title{font-weight:600;margin-bottom:8px}
+    footer{text-align:center;color:var(--muted);margin-top:28px;font-size:13px}
+    @media(max-width: 900px){
+      body{padding:18px}
+      main{grid-template-columns:1fr}
+      .contact{margin-left:0; margin-top:12px}
+    }
+    .screenshot-frame{background:rgba(255,255,255,0.01);padding:14px;border-radius:12px;border:1px dashed rgba(255,255,255,0.02)}
+    .fade-up{transform:translateY(6px);opacity:0;animation:fadeUp .6s forwards}
+    @keyframes fadeUp{to{transform:none;opacity:1}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="fade-up" style="animation-delay:.05s">
+      <div class="avatar">
+        <!-- صورتك بالرابط اللي إنت بعتّه -->
+        <img src="https://chatgpt.com/s/t_691cb9cbf2f48191934e3459124a4b39" alt="Mohamed ali" id="avatarImg" />
+      </div>
+      <div>
+        <h1>Mohamed ali</h1>
+        <div class="sub">Front-End Developer — HTML • CSS • JavaScript • React</div>
+        <div class="sub" style="margin-top:8px">بصمم واجهات متجاوبة وسريعة، وبحاول أخلي تجربة المستخدم بسيطة وممتعة.</div>
+      </div>
+
+      <div class="contact">
+        <a class="btn" href="tel:01093913935">📞 01093913935</a>
+        <a class="btn" href="#" id="liveBtn">Live demo</a>
+        <a class="btn" href="#" id="gitBtn">GitHub</a>
+        <a class="btn primary" href="mailto:example@mail.com">راسلني</a>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card fade-up" style="animation-delay:.12s">
+          <h2 style="margin:0 0 8px">المشاريع</h2>
+          <div class="projects">
+
+            <article class="proj screenshot-frame">
+              <div class="thumb">Project Alpha</div>
+              <div class="proj-info">
+                <h3>Project Alpha — Dashboard UI</h3>
+                <p>لوحة تحكّم متجاوبة معمولة بـ HTML/CSS وJavaScript، mock data، وجداول قابلة للفلترة.</p>
+                <div class="tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">JavaScript</span>
+                  <a class="tag" href="#">Live</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="proj screenshot-frame">
+              <div class="thumb">Project Beta</div>
+              <div class="proj-info">
+                <h3>Project Beta — E-commerce UI</h3>
+                <p>صفحة منتجات وسلة بسيطة مع تحسينات للأداء وresponsive design جاهزة للعرض.</p>
+                <div class="tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">Vite</span>
+                  <a class="tag" href="#">Live</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="proj screenshot-frame">
+              <div class="thumb">Project Gamma</div>
+              <div class="proj-info">
+                <h3>Project Gamma — Interactive Portfolio</h3>
+                <p>Portfolio شخصي متجاوب مع تنقّل سلس وlazy loading للصور وتحسّن SEO مبسّط.</p>
+                <div class="tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">Accessibility</span>
+                  <a class="tag" href="#">Live</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="card fade-up" style="margin-top:14px;animation-delay:.18s">
+          <h2 style="margin:0 0 8px">حول المشروع</h2>
+          <p style="margin:0;color:var(--muted)">الصفحة دي معمولة مخصوص للـ Behance — خد Screenshots وارفَعها على طول.</p>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card fade-up" style="animation-delay:.22s">
+          <div class="section-title">Skills</div>
+          <ul style="padding-left:16px;margin:0;color:var(--muted);line-height:1.7">
+            <li>HTML5 & semantic markup</li>
+            <li>Responsive CSS & Flexbox / Grid</li>
+            <li>Vanilla JS & DOM manipulation</li>
+            <li>React basics & component structure</li>
+            <li>Deploy on GitHub Pages / Vercel</li>
+          </ul>
+        </div>
+
+        <div class="card fade-up" style="margin-top:14px;animation-delay:.26s">
+          <div class="section-title">Contact</div>
+          <p style="margin:0 0 8px;color:var(--muted)">خد لينك الLive demo بعد الرفع وحطه في Behance.</p>
+          <p style="font-weight:600;margin:0 0 10px">01093913935</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Mohamed ali — Front-End Developer
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
